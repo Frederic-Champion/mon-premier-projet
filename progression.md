@@ -1,30 +1,34 @@
 # 📓 Journal de progression — Phase 2
 
-**État arrêté à la Session 141 · 4 novembre 2026 · ~414h de formation (estimé)**
+**État arrêté à la Session 163 · 1er décembre 2026 · ~473h de formation (estimé)**
 
-> ⚖️ **Temporalité** : le §7 des instructions porte la carte de niveau par domaine, **datée S141**. Ce journal ne la redouble pas — il la **corrige au fil des séances**. En cas de divergence, **la source la plus récente fait foi** : une entrée de session postérieure prime sur le §7, sans qu'il soit nécessaire de réécrire les instructions.
+> ⚖️ **Temporalité** : le §7 des instructions porte la carte de niveau par domaine, **datée S163**. Ce journal ne la redouble pas — il la **corrige au fil des séances**. En cas de divergence, **la source la plus récente fait foi** : une entrée de session postérieure prime sur le §7, sans qu'il soit nécessaire de réécrire les instructions.
 
-> **Documents de référence** — `Archive-progression-Phase2-ter.md` (S94→S141) · `Archive-progression-Phase2-bis.md` (S60→S93) · `Archive-progression-Phase2.md` (S36→S59) · `Archive-progression-Phase1.md` (S1→S35) · `dettes-apprentissage.md` (registre, actualisé S119 bis — ⚠️ **5 lignes périmées depuis S129**, voir plus bas) · `audit-exercices-types.md` (partie A vérifiée, partie B non sourcée) · `revision.md` (mesures fin Phase 1) · `Projets_realises_Frederic_S119.md` (⚠️ à régénérer : Shopping Cart, calculatrice `useReducer`, Memory Card `@keyframes`).
-> Les archives sont consultables directement : pour tout détail sur une séance ou une notion antérieure à la S137, aller les lire plutôt que reconstruire de mémoire.
-> *Compte d'heures : ~357h au 08/10 (S119 bis) + ~57h calculées sur les durées notées de S120 à S141.*
+> **Documents de référence** — `Archive-progression-Phase2-quat.md` (S137→S163) · `Archive-progression-Phase2-ter.md` (S94→S141) · `Archive-progression-Phase2-bis.md` (S60→S93) · `Archive-progression-Phase2.md` (S36→S59) · `Archive-progression-Phase1.md` (S1→S35) · `dettes-apprentissage.md` (registre, actualisé S163) · `audit-exercices-types.md` (actualisé S163 ; partie A vérifiée, partie B non sourcée) · `Projets_realises.md` (à jour S163) · `revision.md` (mesures fin Phase 1).
+> Les archives sont consultables directement : pour tout détail sur une séance ou une notion antérieure à la S162, aller les lire plutôt que reconstruire de mémoire.
+> *Compte d'heures : ~414h au 04/11 (S141) + ~59h calculées sur les durées notées de S142 à S163.*
+> 📌 **Exception de chapitre : 2 séances gardées** (au lieu de 5).
 
 ---
 
 ## 🧭 Où on en est — Phase 2
 
-**Séquence Phase 2** : React ✅ → TypeScript des props ✅ → React Router (mode Declarative) ✅ → **bloc React complet ✅** → **Todo List (Odin) 🔄** → **`class` / `this` 🔄** → **Library (Odin), JS pur** → traduction composant classe → hooks → **Next.js** → base de données + authentification → Zod + React Hook Form → shadcn/ui → **SaaS optique** → tests, puis déploiement → Figma → Phase 3.
+**Séquence Phase 2** : React ✅ → TypeScript des props ✅ → React Router (mode Declarative) ✅ → bloc React complet ✅ → Todo List (Odin) ✅ → `class` / `this` ✅ → Library (Odin), JS pur ✅ → lecture des composants classes ✅ → event loop, récursion, container queries ✅ → **Next.js 🔜** → base de données + authentification → Zod + React Hook Form → shadcn/ui → **SaaS optique** → tests, puis déploiement (+ CI simple, Sentry) → Figma → Phase 3.
 
-**🎯 Cap décidé (S119 bis)** : **fin de Phase 2 au 31 janvier 2027**, puis Phase 3 allégée (une fonctionnalité IA greffée sur le SaaS). Pas de retard réel : le planning d'origine était ambitieux, aucun impératif de délai. Critère de candidature : « compétent et confiant », à traduire en conditions concrètes en fin de Phase 2.
+**🎯 Cap décidé (S119 bis)** : **fin de Phase 2 au 31 janvier 2027**, puis Phase 3 allégée (une fonctionnalité IA greffée sur le SaaS). Pas de retard réel : le planning d'origine était ambitieux, aucun impératif de délai. Critère de candidature : « compétent et confiant », à traduire en conditions concrètes en fin de Phase 2. *Avec Next.js qui s'ouvre début décembre, la date est à reconsidérer en fin de bloc base de données + authentification.*
 
-**Ce qui a été fermé depuis la S93** :
-- **Bloc React avant Next.js** : `children`, `useRef`, Context API, hooks personnalisés, `useReducer` (+ union discriminée), `useMemo` / `useCallback` / `React.memo`, portails, `<dialog>`, propagation des événements, ErrorBoundary (`react-error-boundary`).
-- **Projets canoniques** : Memory Card (S101→S104, + secousse `@keyframes` S133-S134) · Shopping Cart (S106→S119, + dark mode en Context et audit accessibilité S131-S132) · calculatrice passée en `useReducer` + mémoïsation (S130).
-- **Dettes du registre soldées** : Git branches + PR (cycle refait seul S104) · coercion + hoisting + `var` · Debugger Chrome (pratiqué S105, à refaire au prochain vrai bug) · `<table>` · types fonction avec paramètres · `unknown` / `instanceof` · `localStorage` · `Promise.all` / `.then` · `@keyframes` · `clamp()`.
+### 🏁 Bilan de fin du front-end (S1 → S163)
 
-**En cours** : Todo List cadrée (énoncé vérifié, mise en page mobile first conçue, branche `todo-list` poussée) · séance `class` / `this` étapes 1 à 5 faites + erreur personnalisée, `bind` à reprendre.
+- **Socle** : HTML, CSS, Tailwind v4, JavaScript (DOM, async, classes, modèle d'exécution), Git + branches + PR.
+- **React complet** : hooks de base, React Router, Context, hooks personnalisés, `useReducer`, mémoïsation, portails, ErrorBoundary, TypeScript des props et typage courant.
+- **Projets canoniques** : Calculator · CV Application · Memory Card · Shopping Cart · Todo List (React + TS) · Library (JS pur + TS, CSS classique). Lighthouse accessibilité 100 sur les trois derniers.
+- **Lire le code d'un autre** : composants classes React lus, traduits dans les deux sens, testés sur le dépôt d'Apheiro (bug réparé, revue de code rendue).
+- **Registre des dettes** : 24 lignes, **plus aucune 🔴**. Les 🟠 restantes arriveront d'elles-mêmes (images et SEO avec Next.js, regex et impression avec le SaaS, debugger au prochain vrai bug, `for...in` en révision).
+- **Ce qu'on emporte de chaud dans Next.js** : la raison de `memo`, un Provider qui ne lit pas son Context, `?.` masquant vs `!`, le bon étage d'un `flex`, `this.setState(maj, callback)`. Context, `useReducer` et mémoïsation y seront rares : **la rotation les entretient**.
+- **Ressenti de Frédéric (S160)** : lecture de l'ancien React acquise mais « fébrile » ; impression que les hooks avancés « commencent à fuir ».
 
-**Domaines verrouillés 🔒 (mode entretien, ne pas réenseigner)** : `useEffect` (S55) · socle fetch async/await (S90) · TS des props (S64) · React Router Declarative (cycles fermés S105-S110) · `useRef` (cycle fermé S108) · Context API + hook personnalisé (cycle fermé S131, écrit seul sur 3 terrains) · circuit `useReducer` + Context (écrit seul S128, N+5 tenu S130).
-⚠️ Le verrou porte sur le **mécanisme**, pas sur les APIs navigateur qu'on y branche — celles-là s'oublient.
+**Domaines verrouillés 🔒 (mode entretien, ne pas réenseigner)** : `useEffect` (S55) · socle fetch async/await (S90) · TS des props (S64) · React Router Declarative (cycles fermés S105-S110) · `useRef` (cycle fermé S108) · Context API + hook personnalisé (cycle fermé S131) · circuit `useReducer` + Context (S128-S130) · `<dialog>` (cycle fermé S143) · propagation des événements (cycle fermé S144) · `class` / `extends` / `super` (cycle fermé S146) · `bind` (cycle fermé S147).
+⚠️ Le verrou porte sur le **mécanisme**, pas sur les APIs navigateur qu'on y branche — celles-là s'oublient. **Verrouillé ne veut pas dire infaillible** : un Provider qui lit son propre Context (S162) est une rechute sur un domaine verrouillé.
 
 ---
 
@@ -34,24 +38,27 @@ _Ce ne sont plus des notions incomprises, mais des **règles sues qui ne se déc
 
 **Réflexes non déclenchés à l'écriture**
 
-- **Tri des dépendances** (`useEffect` / `useMemo` / `useCallback`) 🔴 — règle posée en cours complet S131 (lu **et** peut changer d'un rendu à l'autre ; l'origine d'une prop ne compte pas). Juste sur du vrai code S132 et S134, **rechute S141** : props exclues parce que « fournies par le parent ».
-- **`??` vs `||` entre deux conditions** 🔴 — `??` posé entre deux comparaisons (S141). Repère : comparaisons des deux côtés → `||` ; `??` ne sert qu'à une valeur par défaut sur `null` / `undefined`.
-- **`bind`** 🔴 — oublié en deux jours (S141). **Petit cours demandé en ouverture.**
-- **`memo` : la raison** 🟡 — résultats justes, raison fausse deux fois (S135, S136), juste S137. Geste : lire la balise de l'enfant, prop par prop, « même référence qu'au rendu précédent ? ».
-- **State = donnée, pas phrase** 🟡 (S138).
-- **Vider l'état opposé dans `try` / `catch`** — sorti (décision S139), à surveiller.
+- **`memo` : l'exception à « un composant se rend en entier »** 🔴 — juste à froid en S155, **rechute S163** (« les deux boutons se rendent, ils font partie de `Compteur` »). Confirmé seulement par l'observation. Geste : lire la balise de l'enfant `memo`, prop par prop, « même référence qu'au rendu précédent ? ».
+- **Un Provider fabrique la valeur, il ne lit pas son propre Context** 🔴 — le Provider appelait le hook d'accès (S162). Réponse donnée : tableau canal / émetteur / poste.
+- **`?.` qui masque un `null` vs `!` sur une garantie structurelle** 🟡 — rechutes S154, S156. `?.` légitime seulement quand l'absence est réelle et que « ne rien faire » est le bon comportement.
+- **`flex-row` / `flex-col` sur l'élément qui dispose ses enfants** 🟡 — classe posée un étage trop haut (S163), corrigé seul.
+- **Prop fonction : `fn` vs `fn()`, `() => fn` qui renvoie sans appeler** 🟡 — rechutes S145, S158.
+- **`submit` écouté sur le `<form>`, pas sur le bouton** 🟡 — rechute S154 (un indice a suffi).
+- **Déstructuration `[cle, valeur]` dans un `for...of`** 🟡 — sue, non déclenchée (S160).
+- **Pas de classe Tailwind construite par morceaux** 🟡 — rechute S152 (table de classes complètes).
 
 **Familles récurrentes à surveiller**
 
-- **Setter mal placé** — setter dans le corps (S104), setter appelé dans `value` (S117). Le setter va **dans** une fonction appelée par un événement.
-- **Consigne lue trop vite** — étapes sautées (`console.log` demandé non posé S129, prédiction non faite S141). Pas une incompréhension, mais une mesure perdue.
-- `return` oublié / `return` seul sur sa ligne / `undefined` + nombre → `NaN` : **connus, sortis de rotation** (décision post-S140). Un oubli ponctuel n'est pas un manque de connaissance.
+- **Assemblage de notions connues** — `try` / `catch` + validation + reconstruction dans un même bloc, sans modèle : bloqué (S156). Écrit seul le lendemain quand c'était découpé (S157). Une étape à la fois, sur son propre code.
+- **Consigne lue trop vite** — `Map` (S153), `console.log("fin")` omis (S160), prédiction sautée. Pas un trou, une mesure perdue.
+- **Console non vidée avant de lire un résultat** — faux constat en S163. Rappel à chaque test par la console.
+- **Effort long sur une recherche** — au-delà de 15 min (MDN, doc), demander un indice (règle S149).
 
 **Neuf, un seul passage — ne pas surévaluer**
 
-- `extends` / `super` / `extends Error` + `this.name` 🟢 (juste du premier coup S141, un passage) · pourquoi `super` avant `this` 🟡.
-- Fonction rangée dans un objet 🟡 (« ça me perturbe », S141).
-- `onReset` vs `resetKeys` 🟡 (expliqué S139, non pratiqué) · `Array.isArray` / `every` 🟡 · `inert` 🟡 · `focus-visible` 🟡.
+- Event loop (tâches / microtâches) 🟢 · récursion 🟢 mécanisme / 🟡 arborescence · container queries 🟢 · `do...while` 🟢 compris / 🟡 syntaxe.
+- `this.setState(maj, callback)` 🟡 · `defaultChecked` (non contrôlé) 🟡 · `setState(null)` 🟡 · cycle de vie fonction → classe 🟡.
+- `:has()`, `[data-…]`, `attr()` (lecture) · `pointer-events` · `lastElementChild` · `<svg>` inline → `display: block` · `scroll-snap` (lecture).
 
 ---
 
@@ -61,118 +68,134 @@ _Règle §6 : ouverte en N → rejouée en N+2 → puis en N+5. Une notion ouver
 
 | Notion | Ouverte | Prochaine reprise | État |
 |---|---|---|---|
-| `class` / `this` / `extends` / `super` | S140-S141 | **N+2 ≈ S143**, puis la Library | 🟢 écrit seul, `bind` 🔴 |
-| `bind` | S140 | **ouverture S142** (cours + exercice court) | 🔴 oublié |
-| `<dialog>` / `showModal()` | S135 | **N+5 ≈ S143** | 🟢 sans squelette S138 |
-| Propagation + ErrorBoundary | S137-S138 | **N+5 ≈ S144** | 🟢 N+2 tenu S139 |
-| Portails (`createPortal`) | S135 | à recroiser (N+2 non joué) | 🟡 |
-| `@keyframes` / `animate` | S133-S134 | ⚠️ **N+5 ≈ S139 dépassé** — demande explicite de recroiser | 🟡 « pas du tout acquis » (ressenti) |
-| `Map` / `Set` | rotation | à froid (relu avant de répondre S141) | 🟡 |
+| Event loop (ordre `setTimeout` / `.then` / `await`) | S162 | **N+2 ≈ S164**, puis N+5 ≈ S167 | 🟢 un passage |
+| Container queries (`@container`, `@md:`) | S163 | **N+2 ≈ S165** · test 2 (`md:` sans `@`) non confirmé | 🟢 un passage |
+| `memo` : raison du rendu bloqué | rechute S163 | **recroiser en priorité** (autre code, à froid) | 🔴 à froid |
+| Provider / hook d'accès (qui fabrique, qui lit) | rechute S162 | **recroiser en priorité** | 🔴 |
+| `this.setState(maj, callback)` | S159 | recroiser (lecture de code classe) | 🟡 |
+| `data-*` + délégation | S155 | N+2 non joué → recroiser | 🟢 |
+| Récursion | S162 | **plus tard** (demande de Frédéric) | 🟢 mécanisme |
+| `date-fns` (`parseISO` avant toute échéance) | S149 | en contexte (SaaS) | 🟡 |
+| Composants classes (lecture) | S158-S160 | entretien : une lecture ponctuelle en révision | 🟢 « fébrile » |
 
 ---
 
 ## 📋 File d'attente des notions repoussées
 
-_Liste **complète**, triée par importance. À croiser avec `dettes-apprentissage.md` lors de sa prochaine mise à jour._
+_Liste **complète**, triée par importance. Croisée avec `dettes-apprentissage.md` (S163)._
 
 ### 🔴 Groupe 1 — prérequis réels de la suite (à programmer)
 
-- **Todo List (Odin)** en React + TS, hooks — greffes prévues : fonction factory `creerTodo` · reducer + fonctions pures (« séparer la logique du DOM ») · `localStorage` validé (motif `lirePanier`) · **`reduce` accumulateur objet** (compteur par projet) · **dates** (`Date` natif ou `date-fns`, à décider ensemble) · **erreur personnalisée** (`class ErreurDonnees extends Error`). Pas de tests, pas de déploiement.
-- **Library (Odin), JS pur** — écrire des classes. **Avancée avant Next.js** (décision S140).
-- **Traduction composant classe → fonction + hooks** — après la Library (lire du React d'avant 2019).
-- **Event loop** · **récursion** — créneaux courts. Le « `setTimeout` planifie, ne bloque pas » (S134) est l'entrée de l'event loop.
+- **Next.js** : version et procédure d'installation **à vérifier dans la doc officielle** (qualifier la source). Tutoriel officiel nextjs.org à vérifier comme projet d'ancrage (`audit-exercices-types.md`). Nouveau dépôt ou dossier : à décider ensemble.
+- **Images responsives + SEO technique** — à greffer sur les premières séances Next.js (`<Image>`, Metadata). Dettes 🟠 du registre.
+- **Debugger navigateur** — au prochain vrai bug de logique, avant la console. Dette 🟠 (type B depuis S163).
 - **Exercices de typage TS réguliers** — demande explicite S86. Axe de travail continu, pas une dette.
 - **Utility types au-delà des quatre** — décision S81/S86 : **en lecture uniquement**, avant la phase de candidature.
 
 ### 🟡 Groupe 2 — après Next.js / au moment du SaaS (ne pas encombrer l'ouverture de séance)
 
-- Zod + React Hook Form · shadcn/ui (prérequis déjà acquis : Tailwind, `cn()`, tokens par rôle).
+- Base de données (PostgreSQL / Prisma / Supabase) + authentification.
+- Zod + React Hook Form · **regex** (validation par champ, dette 🟠) · shadcn/ui (prérequis acquis : Tailwind, `cn()`, tokens par rôle).
+- **Calendrier** — demande explicite (S150-S152) : Calendar de shadcn/ui sur le SaaS (rendez-vous), à vérifier.
+- **CSS d'impression** (devis, ordonnance) — dette 🟠.
 - **Tests** (Vitest, React Testing Library, Playwright) — **avant le déploiement du SaaS**.
-- **CI simple** (GitHub Actions : lint + typecheck + tests) + **Sentry** — fin de Phase 2, au déploiement (décision S139).
+- **CI simple** (GitHub Actions : lint + typecheck + tests) + **Sentry** — au déploiement (décision S139).
 - **React Compiler** — décision d'activation au moment du SaaS (v1.0 stable, supporté par Next.js 16, source vérifiée S129).
 - **Figma** — en Phase 2, avant le passage en Phase 3.
-- Regex (formulaires du SaaS) · `IntersectionObserver` version React · `useErrorBoundary` · `useOutletContext` (acquis en usage, non revu depuis Shopping Cart).
-- `peer` (Tailwind) · `@utility` (v4, non vérifié) · CSS d'impression (`@media print` / `print:`) — écarté volontairement S88.
+- **`scroll-snap`** (glissement au doigt) — demande explicite S152, cours léger donné, à pratiquer plus tard.
+- `IntersectionObserver` version React · `useErrorBoundary` · `peer` (Tailwind) · `@utility` (v4, non vérifié) · `for...in` (micro-tâche en révision).
+- Lectures avant candidature : chaîne de prototypes, `call` / `apply`, `static`, generics avancés, BEM, render props.
 
 ### 🗑️ Item mort — à retirer
 
-- Aucun cette fois. Retirés lors de cette refonte car soldés : `children`, `useRef`, `<table>`, Git branches + PR, `useReducer`, `useMemo` / `useCallback` / `React.memo`, Context API, custom hooks, types fonction avancés, `unknown` / `instanceof`, hoisting.
+- Retirés lors de cette refonte car faits : Todo List, Library, traduction composant classe → hooks, event loop, récursion, `while` / `do...while`, container queries, dates (`date-fns`), `reduce` accumulateur objet.
 
 ---
 
 ## 🔄 Rotation de révision éclair active
 
-Une révision éclair = **2 à 3 items, tous avec du code** (écrire 3 à 15 lignes · déboguer · prédire), ~15 min. Jamais sur le sujet du jour, **jamais la même question d'une séance à l'autre** (même notion, autre code). Une réponse juste formulée avec ses mots est une réponse juste.
-**Décision post-S140** : la rotation sert à **entretenir la mémoire dans le temps**, pas seulement à réparer des échecs. Les notions neuves du jour y entrent quelques jours après leur ouverture.
+Une révision éclair = **2 à 3 items, tous avec du code** (écrire 3 à 15 lignes · déboguer · prédire), ~15 min. Jamais sur le sujet du jour, **jamais la même question d'une séance à l'autre** (même notion, autre code). **Dire quand les items sont indépendants** (S157). Une réponse juste formulée avec ses mots est une réponse juste.
+**Décision post-S140** : la rotation sert à **entretenir la mémoire dans le temps**, pas seulement à réparer des échecs. Les notions neuves y entrent quelques jours après leur ouverture.
+**📏 Consigne de tirage (S159)** : piocher **aussi dans les notions anciennes**, non retravaillées depuis longtemps, pas seulement dans les rechutes de la veille. **Pendant Next.js** : au moins un item sur les hooks avancés à chaque révision, tant qu'ils ne reviennent pas en contexte.
 
 **🔴 Priorité haute**
-- Tri des dépendances (`useEffect` / `useMemo` / `useCallback`) — rechute S141
-- **`bind`** (cours en ouverture S142) · `this` : devant le point / dans `new` · flèche vs `bind`
-- **`??` vs `||`** : valeur par défaut / « ou » entre deux conditions (S141)
-- Mémoïsation : gardien / fournisseur · `useMemo` rôle 1 / rôle 2 · objet littéral = nouvelle référence · un composant se rend en entier
-- `Map` et `Set` (demande, à froid)
-- `FormData`
-- `Object.assign` / `structuredClone` (demande)
-- Reducer : sources de valeur (`etat` / `action` / constante) · état initial « en chargement » · annotation de `ETAT_INITIAL` · reducer pur · ordre `(état, action)`
-- Règle → formule (cas en tableau d'abord)
+- `memo` / `useMemo` / `useCallback` : l'exception à « un composant se rend en entier » · objet littéral = nouvelle référence · objet fixe → constante hors composant (rechute S163)
+- Context : un Provider fabrique, il ne lit pas · hook d'accès + garde + `throw` (rechute S162)
+- `useReducer` : circuit complet, **à écrire** (reducer, union d'actions, `dispatch`, état initial)
+- Event loop : prédire un ordre mêlant `setTimeout`, `.then` et `await` (cycle N+2)
+- Container queries : `@md:` (conteneur) vs `md:` (écran) · `flex-*` sur l'élément qui dispose ses enfants (cycle N+2)
+- `?.` masquant vs `!` sur garantie structurelle
+- `this.setState(maj, callback)` vs `setX` + `useEffect`
 
 **🟡 Priorité moyenne**
-- ErrorBoundary : ne protège pas le code du parent · `onReset` vs `resetKeys` · `onReset` sur un formulaire vs `onClick`
-- `!` assertion vs négation (à confirmer une fois) · `throw` / `try` / `catch` : place du `catch` (à confirmer une fois)
-- Erreur personnalisée : `this.name` / `stack` · fonction rangée dans un objet (S141)
-- `<dialog>` : `show()` vs `showModal()` · `::backdrop` appartient au dialog · fond blanc par défaut · `m-auto` (preflight)
-- `Array.isArray` / `every` · state = donnée, pas phrase
-- TS : élargissement des littéraux / annotation de retour · shorthand vs `clé: valeur` · annotation d'un paramètre déstructuré (à confirmer une fois) · Context typé `null` + garde
-- `cn()` : paramètre rest, `ClassValue`, ordre `twMerge(clsx())`
-- `@keyframes` / `animate` (demande — cycle N+5 dépassé)
-- `setTimeout` planifie, ne bloque pas
-- Lazy initializer (le *pourquoi*) · `??` sur chaîne vide · template literal qui écrit `null` · précédence `&&` / `||`
-- `trim()` · `startsWith` · `contains` / `onFocus` / `onBlur` · setter dans `value` · objet par nom / paramètres par position · `useParams`
+- ErrorBoundary : `onError` (plantage) / `onReset` (avant chaque essai) / `resetKeys` (essai automatique) · ne protège pas le code du parent
+- `as Node` (type) vs `contains` (position) · `location.state` = objet transporté, typé `any`
+- `useRef` valeur : critère « est-ce que je l'écris dans mon JSX ? » · `key` pour remonter un champ à `defaultValue`
+- Formulaire : `submit` sur le `<form>` · type par défaut d'un `<button>` · conversions à la sortie de `FormData` (`String` / `Number` / `has`) · `defaultChecked` vs `checked`
+- Composants classes : tiroirs `<Props, State>` · `setState` fusionne / `useState` remplace · `componentDidUpdate` + comparaison ↔ dépendances · un effet = une responsabilité · `setState(null)`
+- Lecture de code : le sens d'une clé se lit là où on l'écrit · suivre une valeur dans des objets imbriqués · lire une pile d'erreur de bas en haut · terminal vs console du navigateur
+- DOM vanilla : `data-*` / `dataset` · délégation (`e.target` + `instanceof`) · `change` vs `click` sur une case · `append` imbriqué / `textContent` efface les enfants · `lastElementChild` vs `lastChild` · `pointer-events: none` · fichier non importé = jamais exécuté
+- Classes JS : `JSON.parse` perd les méthodes → reconstruire · paramètre optionnel + `??` · `find` (objet) vs `findIndex` (position) · une méthode agit sur l'objet qui la porte · `this.methode()` vs `super.methode()`
+- Modules : import circulaire → paramètres · `import type` si le nom ne sert que de type, import normal pour `new`
+- `try` / `catch` qui affecte une valeur dans chaque branche (à confirmer une fois)
+- Déstructuration `[cle, valeur]` dans un `for...of` · `do...while` (au moins un tour, rien après le `while`)
+- `.then` : place du `.catch` en bout de chaîne
+- Dates : `parseISO` avant toute échéance · stocker brut / formater à l'affichage · mois à 0, `getDate` / `getDay`
+- Tri à plusieurs critères (comparateur, stabilité) · table de traduction `Record` + crochets avec clé variable · `Record` : pourquoi l'annoter
+- `@keyframes` + `--animate-*` + `motion-safe:` / `prefers-reduced-motion` (ressenti « fébrile ») · `opacity` de 0 à 1 · `ease-out` pour une entrée
+- CSS classique : reset `margin: 0` vs `auto` · `:has()` / sélecteur d'attribut / `:nth-child` · noms de propriétés (`flex-shrink`, pas `shrink`)
+- Tailwind : `@theme` (crée) vs `.dark` / `@layer theme` (change la valeur) · `inert` (attribut JS) vs `invisible` (classe, annulable par `md:`) · `overflow` sur un axe → l'autre passe en `auto` · `blur` vs `backdrop-blur` · `color-scheme` · `<label>` enveloppant vs `htmlFor` · pas de classe construite par morceaux
+- Mise en page : `self-stretch` vs `w-full` avec marges · `min-h-screen` (plancher) vs `h-screen` + `min-h-0` + `overflow-y-auto` · bouton dans un bouton interdit
 
 **🟢 Priorité basse (entretien)**
-- Positionnement : `relative` / `absolute` / `inset-0` · `top-full`, `left-0`, `w-full`, décalages négatifs, `z-10` · `inset-y-0` · `overflow-y-auto` + `min-h-0`
-- Flex / grid : flex-grow / shrink / basis · `items` / `self` · `items` vs `justify-items` · `stretch` vs `items-start` en colonne · `mt-auto` + chaîne `flex-1` · `order`
-- Texte et image : `truncate` + `min-w-0` + `shrink-0` · `object-cover` · `tabular-nums` · hauteur fixe sur un texte responsive · `clamp()` + `vw`
-- Tailwind divers : `border-transparent` au survol · `inline-flex` · sélecteur d'attribut et pseudo-éléments natifs · préfixes `@theme` · propriété vs valeur arbitraire
-- CSS : `@layer base` vs hors étage · `@theme` vs `:root` · `:root` = `<html>` · `color-scheme` · CSS pur dans un `@keyframes` · deux durées dans la forme courte · `motion-safe:`
-- Accessibilité : `focus-visible` vs `focus` · `inert` · tests clavier hors de l'aperçu VS Code
-- Outils : peer dependency / `~` vs `^` · `npm ci` vs `npm install` · chemins `./` / `../` · lien relatif vs absolu · Git `restore` / `revert`
-- `.then` en écriture (fetch simple et `Promise.all`), entretien
+- **Notions anciennes à réveiller (consigne S159)** : closures et scope · `var` / `let` + boucle · coercion · `fetch` POST · `IntersectionObserver` · `sort()` non mutant · `Object.entries` · `switch` · `localStorage` + `JSON` · `<details>` / `<summary>` · Grid (`col-span`, `auto-rows`) · `position: fixed` + bloc conteneur · `@layer base` · inline vs block
+- `Map` / `Set` (justes à froid S156 ; usage réel de `Map` encore abstrait) · `FormData` + `Object.fromEntries` (juste à froid S156, à confirmer une fois)
+- `reduce` sous plusieurs formes (regroupement confirmé S153, S158) · `Object.assign` / `structuredClone`
+- `bind` / champ en flèche dans une classe · `class` / `extends` (cycles fermés)
+- `??` vs `||` · `setTimeout` / file d'attente · tri des dépendances (justes à froid S142, S147, S154)
+- `createPortal` · `state` d'historique vs URL · `<dialog>` (`show()` vs `showModal()`, `::backdrop`, `m-auto`)
+- `classList` = `DOMTokenList` · `className` / `classList.add` / `setAttribute("class")`
+- Récursion : cas de base, ordre avant / après l'appel (**plus tard**, demande de Frédéric)
+- Lecture ponctuelle d'un court composant classe (entretien de la lecture de l'ancien React)
+- Positionnement, flex / grid, texte et image, accessibilité (`focus-visible`, `inert`), outils (`npm ci` vs `npm install`, peer dependency, `restore` / `revert`, dev vs build) : liste détaillée de la S141 dans l'archive
 
 ### Sortis de rotation (à surveiller, ne plus tirer)
 
-`return` oublié / branche silencieuse · `return` seul sur sa ligne · `undefined` + nombre → `NaN` · argument manquant → `undefined` · `react` vs `react-dom` · `<Routes>` n'accepte que des `<Route>` · `.tsx` de composants n'exporte que des composants · `ring` vs `border` · vider l'état opposé dans `try` / `catch` · De Morgan · `toFixed` renvoie une chaîne · `e.key` vs `e.code` (le principe compte, les noms se vérifient dans la doc) · `memo` : lire la balise de l'enfant · élément toujours rendu pour l'animer · `focus-within` · chaînes truthy · coercion `+` et priorité des opérateurs · `var` / `let` · critère de nettoyage d'un effet · `setInterval` / `clearInterval` · `NavLink` / `end` · `fetch` POST · inline vs block · `Object.entries` · `sort()` non mutant · `position: fixed` · `IntersectionObserver` · `slice` / `splice` · `rem` / `px` · échelle Tailwind · closures / valeur-référence / scope · `fn` vs `fn()`.
+`return` oublié / branche silencieuse · `return` seul sur sa ligne · `undefined` + nombre → `NaN` · argument manquant → `undefined` · `react` vs `react-dom` · `<Routes>` n'accepte que des `<Route>` · `.tsx` de composants n'exporte que des composants · `ring` vs `border` · vider l'état opposé dans `try` / `catch` · De Morgan · `toFixed` renvoie une chaîne · `e.key` vs `e.code` · élément toujours rendu pour l'animer · `focus-within` · chaînes truthy · coercion `+` et priorité des opérateurs · critère de nettoyage d'un effet · `setInterval` / `clearInterval` · `NavLink` / `end` · inline vs block · `position: fixed` · `slice` / `splice` · `rem` / `px` · échelle Tailwind · `fn` vs `fn()` (hors position inhabituelle) · flèche qui renvoie un objet `=> ({ })` · crochets avec variable / clé absente → `undefined` · `+` entre deux tableaux → chaîne · spread de tableau sur `undefined` · `!` assertion vs négation · `Array.isArray` / `every` · propagation · `group-open:`.
 
 ### 🚫 Interdit de tirage
 
-**`reduce` accumulateur objet** — sorti en S68 après 4 passages à froid sans ancrage. Ne revient que porté par un exercice produisant un vrai chiffre à l'écran : **c'est prévu dans la Todo List** (compteur de tâches par projet).
+Aucun. *(`reduce` accumulateur objet, interdit depuis S68, a été levé en S149 après un vrai chiffre à l'écran.)*
 
 ---
 
 ## ⚠️ Points de vigilance actifs
 
-- **Écrire des consignes claires — toujours la récurrence n°1.** Relevé encore en S124, S125 (« avec des consignes floues je ne comprends rien »), S129, S131, S137 (« très mauvaises, de pire en pire »). **Format engagé (S137)** : une consigne = **livrable · résultat attendu à l'écran · tests**, rien d'autre. Compléments qui ont marché : tableau action / données / retour / bouton pour `useReducer` (S124) · visuel ASCII du résultat dès la première consigne (S125) · dans un exercice d'assemblage, indiquer la notion de chaque étape (S126) · écrire le **geste**, pas l'intention (S99) · dire ce qui est un paramètre et ce qui ne l'est pas (S141).
-- **Ne jamais donner un exercice sur un mécanisme non enseigné.** Vérifier chaque notion d'un squelette **avant** de l'écrire.
-- **Dosage.** L'empilement reste une cause d'arrêt net (S106 `useOutletContext`, S112 positionnement, S120 Context, S129 warning, S139 classes). Redécouper avant de recombiner. **Sur une notion abstraite qui ne passe pas, revenir à une image ou à l'observation, jamais ajouter du mécanisme** (S130).
-- **Pas de diagnostic sans la source.** Vider la console avant de lire un résultat de test (S117). Ne pas affirmer de mémoire ce que l'écran peut contredire (S100 `state` au F5).
-- **Commencer par ce qui est réussi.** Les encouragements sur un point réussi sont attendus (S105, rappelé S129).
-- **Ne pas présenter une préférence comme une correction** (S104), ni proposer la refonte d'un code qui fonctionne en séance tardive (S111).
-- **Il se sous-note** — recalibrer vers le haut quand la mesure dépasse l'auto-évaluation. **Symétrie** : un exercice réussi au prix d'un effort long est **fragile**, et le ressenti ne prédit pas la restitution dans les deux sens (S103).
-- **Fatigue de fond.** Vérifier l'énergie **avant** de charger, caler le lourd sur les créneaux frais. Il signale lui-même ses blocages — le prendre au mot.
+- **Écrire des consignes claires — toujours la récurrence n°1.** Format engagé (S137) : **livrable · résultat attendu à l'écran · tests**, rien d'autre. **Nommer l'outil ou la notion attendue** (S143, S148). Dire quand les items d'une révision sont indépendants (S157). Phrase à trous quand une consigne de rédaction est floue (S159).
+- **Simple, synthétique, concis (S155).** Corrections de deux paragraphes maximum. Guider par questions, **ne donner le code que sur demande explicite**. « Version pro » ou « pourquoi c'est mieux » : 3-4 lignes d'abord (version pro · ce qu'elle apporte · pourquoi c'est utile · ce que ça change aujourd'hui), le détail s'il le demande (S145).
+- **Partir de son code.** Quand il a déjà écrit une forme proche, montrer ses fichiers et ne changer qu'une chose (S151, S155). Un exemple entièrement déroulé avant un exercice de même taille (S159). En lecture de code, poser les deux endroits côte à côte (S160).
+- **Observation dès que l'abstrait ne passe pas** — `key` (S148), `memo` (S163), récursion (S162). Ne pas réexpliquer trois fois par écrit.
+- **Ne jamais donner un exercice sur un mécanisme non enseigné** — `parentNode` (S159), tiroirs `<Props, State>` (S158), `confirm()` (S161), factorielle (S162). Vérifier chaque notion d'un exercice **avant** de l'écrire.
+- **Dosage.** Une notion par message, le problème avant le code (S154). Ne pas imposer une abstraction sans usage réel (S155). Un assemblage de notions connues se fait une étape à la fois (S156).
+- **Mise en page** : chercher la solution CSS native avant le JS (S151) ; demander le comportement attendu au défilement et la chaîne des parents avant de proposer (S150).
+- **Décisions de conception** : répondre par la norme pro quand il la demande (S144) ; poser les options en une fois et le laisser trancher (S147).
+- **Pas de diagnostic sans la source.** Vider la console avant de lire un test. N'illustrer qu'avec une valeur vue à l'écran ou dans le code (S159).
+- **Commencer par ce qui est réussi.** Un encouragement court sur un point réussi est attendu.
+- **Il se sous-note** — recalibrer vers le haut quand la mesure dépasse l'auto-évaluation. **Symétrie** : un exercice réussi au prix d'un effort long est **fragile**.
+- **Fatigue de fond.** Vérifier l'énergie **avant** de charger, caler le lourd (Next.js) sur les créneaux frais.
 
-**Règles de travail** : toutes remontées dans les instructions du projet lors de la refonte S141 (§1, §2, §5, §6, §9, §10). Ne pas les chercher ailleurs.
+**Règles de travail** : à remonter dans les instructions du projet lors de la refonte S163 (§1, §6, §9). Après cette refonte, ne plus les chercher ailleurs.
 
-**🎹 Raccourci en cours** : `Alt+Maj+M` (Emmet : Remove Tag, assigné manuellement, fonctionne sur un fragment `<>`). Actés depuis S93 : `Ctrl+Maj+L` · `Alt+Maj+↓` · `Ctrl+Entrée`. Abandonnés : `Ctrl+Maj+\` · Remove Brackets.
+**🎹 Raccourci en cours** : `Ctrl+Alt+↓` / `↑` (Add Cursor Below / Above), couplé à `Fin` / `Début` et `Ctrl+←` / `→` — adopté en S155, pas réutilisé depuis faute d'occasion. Actés depuis S141 : `Alt+Maj+M` (Emmet : Remove Tag, S146). Abandonné : `Alt+Maj+→` / `←` (Expand / Shrink Selection, S155).
 
 ---
 
 ## ➡️ Prochaine étape
 
-1. **Petit cours `bind`** en ouverture, avec un exercice court.
-2. **Todo List** : glissement des panneaux (mobile ~375 px puis `md`) + `types.ts` (`Priorite`, `Todo`, `Projet`, `EtatTodo`, `ETAT_INITIAL` + la phrase « comment une tâche sait à quel projet elle appartient »).
-3. Reprise `class` / `extends` (N+2 ≈ S143), puis la **Library**.
-4. À glisser en reprise : `<dialog>` (≈ S143) · propagation + ErrorBoundary (≈ S144) · `@keyframes` (dépassé).
-5. Registre `dettes-apprentissage.md` à mettre à jour en fin de chapitre React : Context API, hooks personnalisés, `useReducer`, `useMemo` / `useCallback` / `React.memo` soldés ; ajout ESLint de `projet-vite-local` réparé (S132).
+1. **Ouverture** : énergie, puis révision éclair (event loop N+2 · `memo` à froid sur un autre code · une notion ancienne).
+2. **Next.js** : version actuelle et procédure d'installation **lues dans la doc officielle** (source annoncée), puis installation. Dépôt : nouveau ou dans un existant, à décider ensemble.
+3. **Container queries** N+2 ≈ S165 (+ test 2 non confirmé).
+4. Les instructions du projet sont mises à jour (S163) : la carte §7 repart de là.
 
 Vérifier l'énergie en ouverture.
 
@@ -182,348 +205,118 @@ Vérifier l'énergie en ouverture.
 
 # Sessions
 
-## Session 137 — Propagation des événements (fermeture du dialog au clic sur le fond) + ouverture d'ErrorBoundary
+## Session 162 — Révision Context / closure + event loop + point sur les dettes + récursion + `while` / `do...while`
 
-**Durée** : 2h (mercredi). Énergie bonne au départ, **agacement en fin de séance** (assertion `!`, consignes).
+**Durée** : ~2h15 (dimanche, 9h40-12h15). Énergie bonne. Pas d'arrêt net ; deux blocages levés en changeant d'angle (récursion, `do...while`).
 
-**🎹 Raccourci** : `Alt+Maj+M` (Emmet : Remove Tag) — utilisé une fois, « pratique ». Reconduit.
+**🎹 Raccourci** : `Ctrl+Alt+↓` / `↑` — pas encore eu l'occasion, reconduit (« ça viendra »).
 
-**Git deux machines** : versions `node` / `npm` non comparées (resté sur le portable jusqu'au week-end). **À demander au changement de PC**, avec l'adoption de `npm ci`.
-
----
-
-### Révision éclair (2 items)
-
-- **Prédire — `memo`** 🟢 : 3 rendus, **props prises une par une sur la balise de l'enfant**, `VERRES` et `choisir` éliminés, objet littéral identifié, deux corrections justes. **Le point raté en S135 et S136 ressort seul.**
-- **Déboguer — `try` / `catch`** 🟡 : `setErreur` manquant dans le `try` trouvé. Cas symétrique (`setResultat(null)` dans le `catch`) non vu. **Consigne ambiguë de ma part** (relevé par lui).
-
-### 1. Propagation des événements — notion neuve, ouverte
-
-- **Remontée** 🟢 2/2 · **`e.target` vs `e.currentTarget`** + test `target === currentTarget` 🟢 2/2 (dont la marge intérieure).
-- **Dialog** : un clic sur `::backdrop` est attribué au `<dialog>` lui-même · piège du padding du dialog · parade : dialog `p-0`, contenu dans une `div` intérieure.
-- **Écrit avec un indice** (squelette à deux trous) : **early return** `if (e.target !== e.currentTarget) return;` choisi de lui-même 🟢. **Lecture de sa propre condition inversée difficile** → tableau des deux cas (`currentTarget` vaut toujours le dialog) 🟡.
-- **Bords blancs remarqués par lui** → fond blanc par défaut du dialog visible dans les coins (`bg-transparent`) · `backdrop:bg-black/50` déplacé par erreur sur la `div` (le `::backdrop` appartient au dialog). Règle : la boîte → la `div` · la fenêtre modale → le dialog. **5 tests passés.**
-- Question : `onClick` sur tout ? → oui techniquement, mais une action va sur un `<button>` (clavier) ; le fond du dialog est un raccourci souris acceptable (Échap au clavier).
-- **PR + fusion de la branche : à confirmer.**
-
-### 2. ErrorBoundary — ouvert
-
-- **Décision prise ensemble : `react-error-boundary`** (option A). La classe écrite à la main empilerait `class` / `this` / `extends` / `static`. Classes prévues avec le projet Library. _Sources : articles concordants + ancienne doc officielle ; page react.dev non lue directement._
-- **Attrapé / non attrapé** : rendu ✅ · `onClick` ❌ · code différé ❌ (b et c justes). Repère : erreur de rendu → ErrorBoundary · erreur d'action ou d'attente → `try` / `catch`.
-- 🔴 **Assertion `!` non comprise** : lue comme une garde. Deux `!` distingués (`!verre` JS = test · `verre!` TS = effacé), **sans succès, agacement**. Laissé de côté au profit de l'observation à l'écran.
-- **Exercice préparé seul** (`Exercice-ErrorBoundary.tsx`) : structure juste, ErrorBoundary autour de la carte seulement. 🔴 **`({ verre }: Verre | undefined)`** — annotation portée sur ce qui est extrait, **6ᵉ occurrence**.
-- **Principe reformulé juste** : « on fait planter une partie précise seulement, comme un try catch avec message ».
-- Question de fond : pourquoi une erreur sur du code en dur ? → l'exercice provoque la panne à la demande ; en vrai, données inattendues (champ absent d'une API, ancien `localStorage`, bug imprévu). **Ce qu'on prévoit → garde · ce qu'on ne prévoit pas → ErrorBoundary.**
-- **Tests 1 et 2 : non confirmés.**
+**Vérifié en ouverture** : `dist` est bien dans le `.gitignore` d'`odin-library` ✅.
 
 ---
 
-**Niveaux** : `memo` — lire la balise de l'enfant 🟢 · vider l'état opposé 🟡 · propagation 🟢 · `target` / `currentTarget` 🟢 · fermeture au clic sur le fond 🟢 (indice) · lecture d'une condition inversée 🟡 · fond par défaut du dialog / `::backdrop` sur le dialog 🟡 · ErrorBoundary : principe 🟢 / périmètre 🟡 · **assertion `!` vs négation `!` 🔴** · annotation d'un paramètre déstructuré 🔴 (6ᵉ).
+### Révision éclair (2 items, indépendants)
 
-**🆕 Notions ouvertes ce jour** : propagation · ErrorBoundary (`react-error-boundary`).
+- **Écrire — hook d'accès à un Context** 🟢 : `useContext` + garde + `throw` + `return`, juste. **Allé au-delà de la consigne** en écrivant le Provider → 🔴 **le Provider appelait `useMagasin()`** (lit le Context qu'il fournit → `null` → son propre `throw`). « Je me mélange les pinceaux » → **réponse demandée et donnée** : tableau canal / émetteur (fabrique + diffuse) / poste (lit), valeur du Provider tirée d'un `useState`, de props ou d'une constante.
+- **Prédire — closure (`creerCompteur`)** 🟢 : `1 2 1 3`. Raison à préciser : ce n'est pas le nom qui sépare `a` et `b`, chaque appel crée sa propre variable `total`.
+
+### Event loop — ouvert 🟢
+
+- Partie 1 : une seule main · pile d'appels · le navigateur attend à côté · file des tâches · la boucle ne prend la suite que quand la pile est vide. **Prédiction `1 4 3 2` juste** ; précision : un callback entre dans la file quand son minuteur finit, pas dans l'ordre d'écriture.
+- Partie 2 : file des microtâches (`.then`, suite après `await`) vidée entièrement avant chaque tâche · le code avant le premier `await` est synchrone · `Promise.resolve()` (expliqué à sa demande). Prédiction `1 2 3 4 5` juste (⚠️ mes numéros suivaient l'ordre de la réponse), puis **`fin prêt M2 T1 T2` juste sans indice**.
+- Retenu par lui : direct → microtâches → tâches. Précisions données : les microtâches repassent entre deux tâches · `setTimeout` ordonnés par fin de minuteur. Lien React : tout ce qui suit un `await` dans un handler arrive plus tard.
+
+### Point sur `dettes-apprentissage.md` (type A uniquement)
+
+Fait à sa demande. Après cette séance : **plus aucune dette 🔴**. 🟠 restants : regex (SaaS) · images responsives et SEO (Next.js) · container queries (**mardi**) · CSS d'impression. Le reste est du 🔵, surtout en lecture.
+
+### Récursion — ouverte 🟢
+
+- Cours : cas de base + appel récursif sur un problème plus petit · pile d'appels · `RangeError: Maximum call stack size exceeded` sans cas de base · valeur renvoyée qui remonte (`somme`).
+- 🔴 **Exercice factorielle : « très abstrait, je ne comprends pas ce que je fais »** → la factorielle (notion de maths non enseignée) s'empilait sur la récursion. **Ce qui a débloqué** : l'**observation** (« J'entre » / « Je ressors » dans la console, prédiction fausse), puis l'appel `a()` → `b()` qu'il connaît + déroulé décalé copie par copie (« chaque copie garde son `n` et attend celle du dessous »). « Cette fois j'ai compris. »
+- **Exercice en deux étapes écrit seul** 🟢 : ordre décroissant, puis croissant en déplaçant **une seule ligne**, raison juste.
+- Partie 2 en lecture : arborescence imbriquée (`afficher(rayon)`, cas de base implicite par le `forEach` d'un tableau vide, `repeat`) · top 3 des usages (arborescence + **composant React récursif**, objet / JSON imbriqué, arbre système / DOM). Liste imbriquée : la sous-liste va **dans** le `<li>`, compris.
+- **Demande de Frédéric : la récursion entre en rotation, à reprendre plus tard.**
+
+### `while` / `do...while` — soldé (« rien de compliqué »)
+
+- `for` (nombre de tours connu) vs `while` (tant que) · boucle infinie · `while (true)` + `break` (son souvenir de Python) · `do...while` = au moins un tour.
+- **Écrire `while`** 🟡 : résultat juste pour 230 €, mais `reste >= 0` (entre quand il reste 0 €) + `if` / `break` qui doublait la condition. Test « reste 0 » non joué (sa décision) ; correction donnée en une ligne.
+- **Prédire `do...while`** 🟢 (après réflexion) : `do` affiché une fois, `while` jamais.
+- **Écrire `do...while`** : consigne incomprise → reformulée (but en une phrase + deux gestes) · 🔴 **bloc `{ … }` placé après le `while`** (lu par JS comme un bloc isolé, exécuté une fois) → correction demandée et donnée.
+- 🟡 → 🟢 **« je croyais que `do` s'exécute une seule fois »** → « **au moins** une fois », tableau tour par tour. Puis « alors quelle différence avec `while` ? » → **même exemple écrit avec `while`** (premier tirage obligatoire avant la boucle, ligne répétée). Reformulation juste de sa part.
+
+---
+
+**Niveaux** : hook d'accès à un Context 🟢 · Provider fabrique / ne lit pas 🔴 → donné · closure 🟢 · event loop (ordre direct → microtâches → tâches) 🟢 un passage · `Promise.resolve()` 🟢 compris · récursion : mécanisme 🟢 (compris par l'observation) / écriture simple 🟢 / arborescence 🟡 (lecture) · composant récursif 🟡 (lecture) · `while` 🟢 · `do...while` 🟢 compris / syntaxe 🟡 (rien après le `while`).
+
+**🆕 Notions ouvertes ce jour** : event loop (tâches / microtâches) · `Promise.resolve()` · récursion · composant React récursif (lecture) · `while` / `do...while` · `repeat`.
+
+**✅ Dettes soldées** : **event loop** et **récursion** (les deux derniers 🔴 du registre, ouverts) · **`while` / `do...while`**.
 
 **⚠️ Mes erreurs**
+1. **Factorielle donnée comme exercice de récursion** : notion de maths jamais enseignée, empilée sur la nouveauté (§9).
 
-1. **Consignes jugées « très mauvaises, de pire en pire »** par Frédéric. Celle de l'ErrorBoundary était longue et faisait écrire un code volontairement fautif sans le dire clairement. **Engagement : une consigne = livrable · résultat attendu à l'écran · tests. Rien d'autre.**
-2. Item 2 de révision sans dire quoi prédire précisément.
-3. Explication de l'assertion `!` reprise deux fois sans changer d'angle.
+**🔄 Cycle de reprise** : event loop → N+2 ≈ S164 · récursion → plus tard (demande de Frédéric) · Provider / hook d'accès → recroiser.
 
-**🔄 Cycle de reprise** : propagation → N+2 · ErrorBoundary → partie 3 en ouverture · `<dialog>` terrain neuf sans squelette ≈ S138 (toujours attendu) · portails ≈ S138.
+**🔄 Rotation** : **entrent** — event loop : prédire un ordre mêlant `setTimeout`, `.then` et `await` (priorité haute) · récursion (cas de base, ordre avant / après l'appel ; plus tard) · un Provider fabrique la valeur, il ne lit pas son propre Context · `do...while` : au moins un tour, rien après le `while`. **Restent en priorité haute** — `memo` / `useMemo` / `useCallback` · Context + hook d'accès · `useReducer` (à écrire). **Consigne maintenue** : tirer aussi dans les notions anciennes.
 
-**🔄 Rotation** : **entrent** — `!` après la variable (assertion TS) vs `!` avant (négation JS) · `::backdrop` appartient au dialog · fond par défaut du `<dialog>`. **Sort** — `memo` : lire la balise de l'enfant (confirmé une fois, à revoir plus tard). **Restent** — annotation d'un paramètre déstructuré (priorité, 6ᵉ) · vider l'état opposé dans `try` / `catch` · `show()` vs `showModal()` · `m-auto` sur un dialog · `npm ci` vs `npm install` · le reste de la liste S136.
+**🗂️ Documents à mettre à jour (mardi)** : `dettes-apprentissage.md` (plus aucun 🔴 ; soldés depuis S141 : event loop, récursion, `while` / `do...while`, `reduce` accumulateur objet, dates via `date-fns`, classes, lecture des composants classes) · `Projets_realises_Frederic` (Todo List, Library, atelier Apheiro) · instructions du projet (§7 daté S141, règles S145 / S155 à remonter au §1, §4, §5, §11) · archivage de `progression.md` (S142 → S162).
+
+**⏭️ Prochaine étape — mardi**
+1. **Container queries** (dernier 🟠 CSS sans terrain prévu).
+2. **Archivage de `progression.md` + mise à jour des instructions, du registre des dettes et des projets réalisés** : méthode à voir ensemble en ouverture.
+3. Puis **Next.js** : version et procédure d'installation à vérifier dans la doc officielle.
+
+## Session 163 — Révisions reducer / `memo` + container queries
+
+**Durée** : ~45 min (mardi, en plusieurs fois, chrono en pause entre les reprises). Énergie bonne. Pas d'arrêt net.
+
+**🎹 Raccourci** : `Ctrl+Alt+↓` / `↑` — pas encore eu l'occasion, reconduit.
 
 ---
 
-### 🗺️ Avant Next.js — état
+### Révision éclair (2 items, indépendants)
 
-1. Calculatrice `useReducer` + mémoïsation ✅
-2. Dark mode Shopping Cart + audit accessibilité ✅
-3. `@keyframes` sur Memory Card ✅
-4. Portails ✅ · `<dialog>` ✅ · **propagation ✅** · **ErrorBoundary 🔄 (bouton « Réessayer » à faire)**
-5. Todo List (Odin) (+ `reduce` accumulateur objet, dates) ⏳
-6. Créneaux courts : event loop · récursion ⏳
-7. **Next.js**
+- **Écrire — reducer (`switch` + objet complet renvoyé)** 🟢 : juste du premier coup, `useReducer` branché avec l'état initial. Pas de `default` nécessaire (union couverte).
+- **Prédire — `memo` + `useCallback`** 🔴 → 🟢 par l'observation : prédit « les deux boutons se rendent, ils font partie de `Compteur` » (la règle « un composant se rend en entier » sue, **l'exception `memo` non déclenchée**). Tableau donné (référence gardée par `useCallback` → bloqué / flèche recréée → rendu). Console non vidée → faux constat (« les deux se rendent ») → prop `nom` sur chaque bouton + console vidée → **confirmé à l'écran** : seul le 2ᵉ se rend.
+
+### Container queries — ouvert 🟢
+
+- Cours (source vérifiée : doc Tailwind + dépôt du plugin, natif depuis v4.0) : media query = écran / container query = conteneur parent · CSS natif (`container-type: inline-size` + `@container (min-width: …)`) puis Tailwind (`@container` sur le parent, `@md:` sur l'enfant, mobile first, `@max-md:`) · `md:` pour la mise en page de la page, `@md:` pour un composant réutilisé.
+- **Exercice** : `CarteMonture` placée deux fois (large / étroite), largeur passée par la page (`className`, bonne idée). **Variante valable** : `@container` sur l'`<article>` lui-même, mise en page sur la `<div>` enfant. Erreur : `flex flex-col` **un étage trop haut** (sur l'`<article>`, pas sur l'élément qui dispose les enfants) → corrigé seul, fonctionne. Retouches signalées : `className: any` → `className?: string` · template literal → `cn()`. **Test 2 (`md:` sans `@`) : non confirmé.**
+
+---
+
+**Niveaux** : reducer 🟢 · `memo` (raison) 🔴 à froid → 🟢 observé · console vidée avant de lire 🟡 (rappel) · container queries 🟢 (un passage) · `flex-row` exige un parent `flex` (le bon étage) 🟡.
+
+**🆕 Notions ouvertes ce jour** : container queries (`@container`, `@md:`, `@max-md:`, `container-type`).
+
+**✅ Dettes soldées** : **container queries** (dernier 🟠 CSS sans terrain prévu).
+
+**🔄 Cycle de reprise** : container queries → N+2 · `memo` → recroiser en priorité · event loop → N+2 ≈ S164.
+
+**🔄 Rotation** : **entrent** — `@md:` (conteneur) vs `md:` (écran) · `flex-row` / `flex-col` sur l'élément qui dispose ses enfants. **Restent en priorité haute** — `memo` : l'exception à « un composant se rend en entier » (rechute) · event loop · Context (un Provider fabrique, ne lit pas).
+
+**🗂️ Mises à jour faites (fin de S163, autre conversation)** : archive S137 → S163 créée · `dettes-apprentissage.md` · `Projets_realises.md` · `audit-exercices-types.md` · nouveau `progression.md` · instructions du projet (à suivre).
 
 **⏭️ Prochaine étape**
+1. **Next.js** : version et procédure d'installation à vérifier dans la doc officielle.
+2. Révision éclair : event loop N+2 · `memo` à froid.
 
-1. Confirmer : PR de la branche dialog · tests 1 et 2 de l'ErrorBoundary.
-2. **ErrorBoundary, partie 3** : bouton « Réessayer » (`resetErrorBoundary`), puis un ErrorBoundary dans le Shopping Cart.
-3. Reprise `<dialog>` + portails sur terrain neuf.
-4. Puis Todo List → Next.js.
+🆕 **Le chapitre front-end est terminé.** Tu peux créer une nouvelle conversation pour la suite : **Next.js**.
 
-## Session 138 — ErrorBoundary terminé (reset, Shopping Cart, validation du `localStorage`) + reprise `<dialog>` sans squelette
+### Mise à jour du projet (fin de S163, ~1h15, autre conversation)
 
-**Durée** : 2h (jeudi, 1h10 le midi + 50 min le soir). Énergie bonne, frustration passagère le midi (extraction de la bande latérale).
+**Durée totale S163** : ~2h (45 min de révisions + container queries · 1h15 de mise à jour du projet).
 
-**🎹 Raccourci** : `Alt+Maj+M` — peu utilisé, reconduit.
+- **Archive** : `Archive-progression-Phase2-quat.md` (S137 → S163) créée.
+- **`dettes-apprentissage.md`** : 31 → 24 dettes, **plus aucune 🔴** (event loop, récursion, boucles, `reduce` accumulateur objet, dates, container queries soldés ; debugger en type B).
+- **`Projets_realises.md`** (renommé) : Todo List, Library, composants classes, atelier Apheiro, socle JS S142 → S163.
+- **`audit-exercices-types.md`** : Todo List et Library ✅ ; prochain ancrage = Next.js puis SaaS.
+- **`progression.md`** : en-tête refondu pour le chapitre Next.js (bilan de fin du front-end, rotation et entretien détaillés), exception de chapitre : 2 séances gardées.
+- **Instructions du projet** : carte §7 datée S163, règles de travail S142 → S163 remontées (§1, §6, §9), dépôts, outils et documents à jour. §10 inchangé.
 
-**Confirmés en ouverture** : PR de la branche dialog faite · tests 1 et 2 de l'ErrorBoundary passés.
-
----
-
-### Révision éclair (2 items)
-
-- **Écrire — signature de composant** 🟢 : `({ client, onModifier }: { client: Client; onModifier: … })`. **L'annotation porte enfin sur ce qui arrive, du premier coup, après 6 occurrences.** Seul écart : `() => void` au lieu de `(nom: string) => void`.
-- **Écrire — tri sans mutation** 🟢 : `toSorted` + `localeCompare`. Nommage (`trier` = verbe → `triees`).
-
-### 1. ErrorBoundary — fin du cycle
-
-- **`resetKeys`** : 1ᵉʳ jet `resetKeys={verre}` → tableau attendu, `[id]` (la source plutôt que la valeur déduite). Questions posées : pourquoi un tableau (plusieurs valeurs possibles, même raison que les dépendances d'un effet) · `{[id]}` = accolades JSX + crochets du tableau. 🟢
-- **`fallbackRender` + `resetErrorBoundary`** : structure juste, rattachée au motif `NavLink`. 🔴 **`onReset` sur un `<button>`** (événement de formulaire, échec silencieux, famille `onSubmit` sur un bouton) → `onClick`. Test « Réessayer replante tant que la cause est là » compris. 🟢
-- Points donnés sans exercice : placement par zone (pas un seul en haut) · dev / prod · `onError` + Sentry · `useErrorBoundary` (mentionné).
-- **Shopping Cart** : question de fond fondée (« à quoi ça sert, les fetch sont déjà traités ? ») → cas réel du **panier `localStorage` d'une ancienne version**. Schéma « disjoncteur par pièce » pour le rôle autour de `<Outlet />`. **Initiative de sa part : vider le panier dans le bouton** → corrigé en `setPanier([])` (le state est déjà chargé, `localStorage.clear()` effaçait tout) + `resetKeys={[location.pathname, panier]}`.
-- **Test réel** (panier cassé dans l'onglet Application) → page blanche malgré l'ErrorBoundary : le `reduce` et le `.map()` de l'`<aside>` sont **exécutés par `LayoutPage`**. Règle : **un ErrorBoundary protège les composants qu'il enveloppe, pas le code calculé par le parent dans son JSX.** Expliquée le soir avec un schéma en deux temps. 🟡
-- **Extraction `BandePanier` refusée par lui** (retour en arrière). **Solution pro retenue : valider à l'entrée** → fonction pure `lirePanier()` (`try` / `catch` autour de `JSON.parse`, `Array.isArray`, `every`) passée en lazy initializer. **Test passé** : panier cassé remplacé par `[]`. Solutions entreprise données par ordre : valider à l'entrée (Zod, clé versionnée) → ErrorBoundary par zone → ErrorBoundary racine + suivi. Ne pas semer des `?.` pour masquer.
-- **Neuf** : `Array.isArray` 🟡 (cours détaillé demandé : `JSON.parse` renvoie ce que le texte décrit ; `typeof` ne distingue pas tableau / objet / `null`) · `every` 🟡.
-
-### 2. Reprise `<dialog>` — terrain neuf, sans squelette ✅
-
-Ref typée, `showModal()` / `close()`, `backdrop:`, fermeture au clic sur le fond en `&&`, bouton masqué après annulation. **6 tests passés dans Chrome.** Échap ne fonctionne pas dans l'**aperçu de VS Code**, qui intercepte la touche → repère : clavier et accessibilité se testent dans un vrai navigateur.
-
-### 3. `===` vs `!==` dans le test du fond — enfin compris ✅
-
-Bloqué depuis S137. Deux explications par tableau n'avaient pas suffi. **Ce qui a débloqué** : sa lecture supposait le fond **en dehors** du dialog ; or **le fond appartient au dialog** (un clic dessus est rapporté comme un clic sur le dialog lui-même), tandis que la boîte est couverte d'enfants. Vérification proposée par `console.log(e.target)`. Repère annexe : `&&` / `if` → condition pour **agir** · early return → condition pour **partir**.
-
----
-
-**Niveaux** : annotation d'un paramètre déstructuré 🟢 (enfin) · type fonction avec paramètre 🟡 · `toSorted` / `localeCompare` 🟢 · `resetKeys` 🟢 · `fallbackRender` 🟢 · `onReset` vs `onClick` 🔴 → corrigé · placement d'un ErrorBoundary 🟢 · ce que protège un ErrorBoundary (composants vs code du parent) 🟡 · valider à l'entrée 🟢 (appliqué, compris) · `Array.isArray` / `every` 🟡 · **`<dialog>` 🟢 (sans squelette, terrain neuf)** · fermeture au clic sur le fond 🟢 · `target === currentTarget` sur un dialog 🟢 (compris) · state = donnée, pas phrase 🟡.
-
-**⚠️ Mes erreurs**
-
-1. **Extraction de `BandePanier` proposée trop vite**, en fin de créneau et sur un code non vu en entier → rejetée, retour en arrière. La validation à l'entrée était la solution la plus simple et la plus pro : elle aurait dû venir en premier.
-2. Explications de `===` / `!==` reprises deux fois sous le même angle avant de chercher où était le malentendu.
-
-**🔄 Cycle de reprise** : ErrorBoundary → N+2 · `<dialog>` → N+5 ≈ S143 · propagation → N+2 ≈ S139 · portails → à recroiser.
-
-**🔄 Rotation** : **entrent** — ErrorBoundary ne protège pas le code du parent · `onReset` (formulaire) vs `onClick` · `Array.isArray` / `every` · state = donnée, pas phrase · tests clavier hors aperçu VS Code. **Sortent** — annotation d'un paramètre déstructuré (à confirmer une fois, plus en priorité) · `toSorted` / `localeCompare`. **Restent** — `!` assertion vs négation · `::backdrop` appartient au dialog · vider l'état opposé dans `try` / `catch` · `show()` vs `showModal()` · `npm ci` vs `npm install` · le reste de la liste S136.
-
----
-
-### 🗺️ Avant Next.js — état
-
-1. Calculatrice `useReducer` + mémoïsation ✅
-2. Dark mode Shopping Cart + audit accessibilité ✅
-3. `@keyframes` sur Memory Card ✅
-4. Portails ✅ · `<dialog>` ✅ · propagation ✅ · **ErrorBoundary ✅**
-5. **Todo List (Odin)** (+ `reduce` accumulateur objet, dates) ⏳
-6. Créneaux courts : event loop · récursion ⏳
-7. **Next.js**
-
-**⏭️ Prochaine étape**
-
-1. **Todo List (The Odin Project)** : énoncé à vérifier sur theodinproject.com avant de cadrer, en React + TS, sur branche.
-2. En ouverture : reprises propagation et ErrorBoundary (N+2).
-
-## Session 139 — Reprises propagation / ErrorBoundary + cadrage de la Todo List (mobile first) + question `class` / `this`
-
-**Durée** : ~3h (vendredi, 1h + 1h35 avec pause, puis 25 min de relecture de code en solo). Énergie bonne.
-
-**🎹 Raccourci** : `Alt+Maj+M` (Emmet : Remove Tag) — peu utilisé, reconduit.
-
-**Deux machines** : toujours sur le portable. Comparaison `node -v` / `npm -v` + adoption de `npm ci` → **dimanche**, au retour sur le fixe.
-
-**Ressenti en ouverture** : propagation / ErrorBoundary 5-6/10 → **sous-évalué** (les deux reprises 🟢).
-
----
-
-### Révision éclair (2 items)
-
-- **Prédire — `!` assertion vs négation + `Array.isArray`** 🟢 : `false` / `false` / `"object"` justes. **Distinction des deux `!` expliquée seul** (assertion TS effacée à la compilation, négation JS exécutée). Bloqué en S137. Précision : le `!` retire `null` **et** `undefined`.
-- **Déboguer — vider l'état opposé dans `try` / `catch`** : 1ᵉʳ cas trouvé (`setErreur(null)`), cas inverse trouvé en une question → principe « repartir d'un état propre au début du calcul ». **Passé au vert sur décision de Frédéric.**
-
-### 1. Reprises (N+2) — 🟢 toutes les deux
-
-- **Propagation** : ordre bouton → article → section ✅ · `e.target === e.currentTarget &&` ✅. Précision : un clic dans la `section` hors article déclenche son propre handler.
-- **ErrorBoundary** (fiches clients, `mutuelle!`) : `key` sur l'ErrorBoundary (élément le plus extérieur du `.map()`) ✅ · `fallback` en `<li>` pour garder un `<ul>` valide ✅ · test sans ErrorBoundary (toute l'app démontée) ✅ · `!` = silence de TS, `TypeError` à l'exécution ✅.
-- **Props de `react-error-boundary` expliquées à sa demande** (autocomplétion) : `fallback` / `fallbackRender` / `FallbackComponent` (une seule des trois) · `onError` (suivi d'erreurs) · `resetKeys` (reset automatique quand une valeur change, **seulement en état d'erreur**) · **`onReset`** (réparer la cause avant de retenter ; utile surtout avec `FallbackComponent`) 🟡 expliqué, non pratiqué · `children` = la zone protégée. Snippets VS Code ≠ props.
-
-### 2. Tests, CI, CD, Sentry — questions de fond
-
-Trois moments différents, complémentaires : tests (avant) · CI (vérifs automatiques à chaque PR) · CD (mise en ligne automatique, Vercel) · Sentry (erreurs des vrais utilisateurs).
-**🎓 Décision** : **CI simple (GitHub Actions : lint + typecheck + tests) et Sentry en fin de Phase 2**, au déploiement du SaaS.
-
-### 3. Todo List — cadrage
-
-- **Énoncé vérifié sur theodinproject.com** : projet du module « Organiser son code JavaScript » (JS pur, factories/classes, webpack).
-- **🎓 Décision** : adaptation **React + TS** (synthèse du bloc React). Point 1 → **fonction factory** `creerTodo`, pas de classes · point 4 « séparer la logique du DOM » → reducer + fonctions pures · point 8 → `localStorage` validé (motif `lirePanier`). Pas de tests, pas de déploiement. `date-fns` ou `Date` natif : à décider ensemble au moment des dates (ressenti « moyen chaud »).
-- **Inspirations retenues** : Apheiro (React, design épuré) + Cambuchi (couleur par priorité, modale de confirmation).
-- **Fait** : page + `<Route>`. ⚠️ Travail commencé **sur `main`** → `git switch -c todo-list` proposé. **Branche créée ? Entrée d'accueil faite ? À demander.**
-- **Mise en page conçue par lui, mobile first** : un seul panneau visible sur mobile avec **glissement projets ↔ tâches**, deux colonnes à `md`. Remarques retenues : `<select>` redondant avec la colonne de projets · **projet par défaut (une tâche appartient toujours à un projet) ≠ vue « Toutes » (filtre)** · cocher / déplier / supprimer à prévoir · calendrier et couleurs en **bonus** (« Paramètre des couleurs » : question ouverte).
-- **Outils prévus, tous connus** : union `"projets" | "taches"` · panneaux toujours rendus + `translate-x` · `inert` sur le panneau caché · `md:grid` · Retour en `md:hidden` · `<dialog>` pour « Nouvelle tâche ».
-- **Mobile first — question de fond** : en Tailwind, le **code** est toujours mobile first (doc officielle vérifiée : classes sans préfixe = toutes tailles, `sm:` ≠ « mobile ») · la **conception** dépend du produit (outil métier souvent pensé ordinateur) · méthode pro : aperçu étroit (~375 px, mode appareil des DevTools), puis élargir jusqu'à ce que ça casse et ajouter le préfixe là. Composant par composant.
-
-### 4. `class` / `this` — question de Frédéric
-
-Croisés dans du vieux React (`extends Component`) et en lisant du code, sans comprendre → sentiment d'un **« gros manque »** et d'un frein au recrutement (lire du code de 5 ans).
-Recalibrage : `class` = ES6 (2015), pas du « JS classique » ; il lit déjà le reste du JS. Composants classes = React d'avant 2019, encore présents en entreprise.
-⚠️ Explication donnée en un bloc (classe JS + `this` + héritage + composant classe React) → **« je me sens perdu »**.
-**🎓 Décision** : **séance dédiée rapidement, avant Library** : savoir **lire** une classe JS (une idée à la fois, forme longue d'abord), puis lire un composant classe React par traduction (`this.state` ↔ `useState`, cycle de vie ↔ `useEffect`). Library reste pour l'**écrire**.
-
----
-
-**Niveaux** : `!` assertion vs négation 🟢 · `Array.isArray` 🟢 · vider l'état opposé 🟢 (décision) · propagation 🟢 · `target` / `currentTarget` 🟢 · ErrorBoundary 🟢 (placement, `key`, `fallback`) · `onReset` 🟡 (expliqué) · tests / CI / CD / Sentry 🟢 (compris) · mobile first : code vs conception 🟢 · `class` / `this` 🔴 (jamais enseigné).
-
-**⚠️ Mes erreurs**
-1. **Classes et `this` expliqués d'un bloc** (quatre notions dans un message) → perdu. Récurrence du dosage.
-2. Squelette lu comme un écran de bureau alors qu'il était pensé mobile first.
-
-**🔄 Cycle de reprise** : propagation + ErrorBoundary → **N+5 ≈ S144**.
-
-**🔄 Rotation** : **entrent** — **`Map` et `Set`** (demande explicite) · **`FormData`** (oublié) · `onReset` vs `resetKeys`. **Sort** — vider l'état opposé dans `try` / `catch`. **À confirmer une fois** — `!` assertion vs négation. **Restent** — ErrorBoundary ne protège pas le code du parent · `onReset` (formulaire) vs `onClick` · `Array.isArray` / `every` · state = donnée, pas phrase · `::backdrop` appartient au dialog · `show()` vs `showModal()` · `npm ci` vs `npm install` · le reste de la liste S136.
-
----
-
-### 🗺️ Avant Next.js — état
-1. Calculatrice `useReducer` + mémoïsation ✅
-2. Dark mode Shopping Cart + audit accessibilité ✅
-3. `@keyframes` sur Memory Card ✅
-4. Portails ✅ · `<dialog>` ✅ · propagation ✅ · ErrorBoundary ✅
-5. **Todo List (Odin)** 🔄 (cadrée, mise en page conçue) (+ `reduce` accumulateur objet, dates)
-6. **Séance `class` / `this` (lecture)** ⏳ — avancée à sa demande
-7. Créneaux courts : event loop · récursion ⏳
-8. **Next.js**
-
-**⏭️ Prochaine étape — demain (1h minimum, 2h si possible)**
-1. Vérifier : branche `todo-list` + entrée d'accueil.
-2. **Glissement des panneaux** (mobile ~375 px puis `md`), données en dur.
-3. **`types.ts`** : `Priorite`, `Todo`, `Projet`, `EtatTodo`, `ETAT_INITIAL` + la phrase « comment une tâche sait à quel projet elle appartient ».
-4. **Séance `class` / `this`** au prochain créneau frais (dimanche ou lundi).
-
-## Session 139 bis — Lecture solo : `this` et `class`
-
-**Durée** : 2h (samedi, en solo). Lecture seule (javascript.info, Grafikart, MDN), pas de code. Objectif : préparer le terrain de la séance dédiée. **Ressenti : tout reste obscur, « très abstrait ».** Notion classée **non vue** au registre (règle S94) : séance complète à faire ensemble.
-
-## Session 140 — Lecture solo « Objets : les bases » + séance `class` / `this` (étapes 1 à 4) + décision Library avancée
-
-**Durée** : ~4h (dimanche, PC fixe) : 1h30 de lecture solo le matin + ~2h30 avec Claude l'après-midi. Énergie bonne.
-
-**🎹 Raccourci** : `Alt+Maj+M` — non renseigné, reconduit.
-
-**Deux machines** : les versions du §5 (Node 24.15.0 / npm 11.12.1) sont celles du **fixe**. Portable à relever **mardi** (hypothèse : version plus ancienne, installé en premier). **`npm ci` adopté** dans le rituel, fonctionne. Rapport d'audit (12 « moderate ») lu et ignoré pour l'instant : jamais `npm audit fix` sur une seule machine (il réécrit le lock). Branches `main` et `todo-list` poussées depuis le portable, tirées sur le fixe ✅.
-
----
-
-### 1. Lecture solo — javascript.info, « Objets : les bases » (page entière)
-
-Ressenti : **3/4 compris, 1/4 abstrait**. Questions traitées : `Symbol` (rare dans le code d'application, sert au langage et aux bibliothèques : `Symbol.iterator`, marquage des éléments React) · « primitive » = le nom de la famille copiée par valeur · conversion objet → primitive : à retenir pour ses effets (`"[object Object]"`, `date2 - date1` en millisecondes). Les deux en **basse priorité**.
-**Découverts, entrent en rotation** : `Object.assign` (ancêtre du spread, copie superficielle) · `structuredClone` (copie profonde native).
-**🎓 Objectif posé par Frédéric** : combler les trous du socle JS pour une compréhension plus stable. Démarche validée (lu = ouvert, pas acquis).
-
-### 2. Décision — où apprendre les classes
-
-**Déclencheur** : code GitHub d'Apheiro illisible pour lui (« presque démoralisé ») + conviction qu'un junior maintiendra du code ancien (comme `async`/`await` vs `.then`).
-**Idée de Frédéric** : faire la Todo List en composants classes. **Écartée d'un commun accord** : les hooks ne fonctionnent pas dans une classe (perte des cycles `useReducer` / Context / hooks personnalisés), on n'écrit plus de composants classes en entreprise, et trois difficultés empilées.
-**🎓 Décision** : Todo List en hooks · **Library (Odin) en JS pur avancée juste après la Todo List, avant Next.js** (au lieu de la fin de Phase 2) · **exercice de traduction composant classe → fonction + hooks** après la Library · bonus : une erreur personnalisée (`class ErreurDonnees extends Error`) dans la Todo List.
-
-### 3. Séance `class` / `this` — étapes 1 à 4 (fichier `.js` lancé avec `node`, hors TS sur sa décision)
-
-- **Étape 1 — méthode et `this`** 🟢 : 3/3 en prédiction, dont la méthode prêtée à un autre objet (règle « `this` = l'objet devant le point au moment de l'appel »). `estCher()` : `if` sans `else` → `undefined` au lieu de `false` → `return this.prix > 200`.
-- **Étape 2 — fonction constructeur et `new`** 🟢 : `Client` écrit seul et juste. Les trois temps de `new`, convention de la majuscule, « instance » = objet + lien vers son moule (`instanceof`). TS refuse `new` sur une fonction ordinaire, ce qui pousse vers `class`.
-- **Étape 3 — `class`** 🟢 : traduction de `Client` juste · classe `Verre` écrite seul (`constructor`, méthodes sans `function` ni virgule). Accroches : `};` après les méthodes · `remise` calculant le montant de la remise au lieu du prix remisé · **`return` oublié dans `prixRemise`** (2ᵉ branche silencieuse de la séance). Classe = sucre syntaxique sur la fonction constructeur, méthode écrite une fois et partagée, erreur claire sans `new`.
-- **Étape 4 — `this` perdu** 🟢 : B prédit en erreur ✅ (raison précisée : rien devant le point au moment de l'appel). Réparations : `() => cpt.ajouter` sans parenthèses, puis `bind(cpt.ajouter)` mal placé → **corrigés après indices** (`() => cpt.ajouter()` · `cpt.ajouter.bind(cpt)`). Lien fait avec `this.ajouter = this.ajouter.bind(this)` du vieux React.
-- **Outillage** : `node chemin/fichier.js` depuis la racine (`MODULE_NOT_FOUND` sinon) · **`node --watch`** pour relancer à chaque sauvegarde · flèche ↑.
-
-**Ressenti de fin** : « pas la pleine lumière, mais je distingue dans la pénombre ».
-
----
-
-**Niveaux** : méthode + `this` 🟢 · fonction constructeur + `new` 🟢 · `class` / `constructor` / méthodes 🟢 (écrit seul) · instance / `instanceof` 🟢 · `this` perdu + flèche / `bind` 🟡 (réparé avec indices) · `extends` ❌ (étape 5) · `npm ci` 🟢 · lecture d'un rapport `npm audit` 🟡.
-
-**🆕 Notions ouvertes ce jour** : `class` · `constructor` · `this` (deux règles) · `new` · `bind`.
-
-**⚠️ Mes erreurs** : consigne « `node classes.js` » donnée sans préciser qu'elle suppose un fichier à la racine → `MODULE_NOT_FOUND`.
-
-**🔄 Cycle de reprise** : `class` / `this` → **N+2 ≈ S142**, puis la Library · propagation + ErrorBoundary → N+5 ≈ S144.
-
-**🔄 Rotation** : **entrent** — `Object.assign` / `structuredClone` · `this` = devant le point / `this` dans `new` · flèche vs `bind` · `return` oublié dans une méthode. **Restent** — `Map` / `Set` · `FormData` · `onReset` vs `resetKeys` · `!` assertion vs négation (à confirmer une fois) · ErrorBoundary ne protège pas le code du parent · `Array.isArray` / `every` · state = donnée, pas phrase · `::backdrop` appartient au dialog · `show()` vs `showModal()` · le reste de la liste S136.
-
----
-
-### 🗺️ Avant Next.js — état
-1. Calculatrice `useReducer` + mémoïsation ✅
-2. Dark mode Shopping Cart + audit accessibilité ✅
-3. `@keyframes` sur Memory Card ✅
-4. Portails ✅ · `<dialog>` ✅ · propagation ✅ · ErrorBoundary ✅
-5. **Todo List (Odin)** 🔄 (cadrée, mise en page conçue) (+ `reduce` accumulateur objet, dates, erreur personnalisée)
-6. **`class` / `this`** 🔄 (étapes 1-4 ✅, `extends` ⏳)
-7. **Library (Odin), JS pur** ⏳ — avancée avant Next.js
-8. Traduction composant classe → hooks ⏳
-9. Créneaux courts : event loop · récursion ⏳
-10. **Next.js**
-
-**⏭️ Prochaine étape**
-1. **Étape 5 : `extends`** (+ `super`), avec l'erreur personnalisée comme cas réel.
-2. **Todo List** : glissement des panneaux (mobile ~375 px puis `md`) + `types.ts`.
-3. Mardi sur le portable : relever `node -v` / `npm -v`.
-
-_La liste de rotation consolidée post-S140 (01/11) a été remontée dans l'en-tête. Version d'origine dans `Archive-progression-Phase2-ter.md`._
-
-## Session 141 — Reprise `class` / `this` + `extends` / `super` + erreur personnalisée
-
-**Durée** : ~2h (mardi, 1h05 le midi + ~55 min le soir). Énergie bonne. Portable.
-
-**🎹 Raccourci** : `Alt+Maj+M` (Emmet : Remove Tag) — pas encore utilisé, reconduit.
-
-**Deux machines** : versions **identiques** (Node 24.15.0 / npm 11.12.1). La piste « npm différent » pour le `package-lock.json` réécrit est écartée. Cause non identifiée, non bloquante : `npm ci` dans le rituel empêche le problème de revenir.
-
----
-
-### Révision éclair (2 items)
-
-- **Écrire — dépendances d'un `useEffect`** 🔴 : `[statut]` seul. `numero` et `client` exclus parce que « fournis par le parent ». **Rechute sur la règle posée en S131** : l'origine d'une valeur ne compte pas, seulement si elle peut changer d'un rendu à l'autre. `CLE` exclue à raison. Réponse : `[numero, client.nom, statut]`.
-- **Prédire — `Set`** 🟢 4/4, **après 20 min de relecture de la page Map / Set** (oubliée). Pas une mesure à froid. Bon réflexe d'aller à la doc.
-
-### 1. Reprise `class` / `this` (N+1)
-
-- **Classe `Commande` écrite seule** 🟢 (`constructor`, `this.articles = []`, `push`, `reduce`). Question avant d'écrire : une propriété créée par le constructeur sans être un paramètre → expliquée, comprise.
-- **`this` perdu** : prédiction non faite (lancé directement, « consigne lue trop vite »). **Réparation par flèche juste, avec le paramètre transmis** `(prix) => cmd.ajouter(prix)` 🟢. Ce qu'il y a devant le point au moment de l'appel (`bouton`) : donné.
-- **`bind` oublié en deux jours** 🔴 → **petit cours demandé en ouverture de la prochaine séance**, puis à recroiser.
-- **Fonction rangée dans un objet** (`{ onClick: () => … }`) : « ça me perturbe, peu croisé ». Forme longue donnée + rattachement à ce qu'il utilise déjà (props fonction, `value` d'un Context, méthodes d'une classe). 🟡
-- Retouches : `return` inutile devant `push` · paramètres du `reduce` inversés (`(acc, prix)`). Corrigés.
-
-### 2. `extends` + `super` — notion neuve, ouverte
-
-- **`CommandeLentilles` juste du premier coup** 🟢 : `extends`, `super` avant `this`, propriété propre. **`this.total()` réutilisé spontanément** dans `prixMensuel()` au lieu de refaire le `reduce`.
-- Test `super` en commentaire : `ReferenceError` lu. Explication imprécise (« pas de chemin vers les données ») → précisé : **l'objet n'existe pas encore**, c'est le constructeur parent qui le fabrique. 🟡
-- Accent dans un nom de variable (`numéro`) : convention rappelée.
-
-### 3. Erreur personnalisée (`extends Error`)
-
-- Classe `ErreurOrdonnance` + `verifierSphere` + `try` / `catch` avec `instanceof`.
-- 🔴 **`??` au lieu de `||` entre deux comparaisons.** Réponse demandée et donnée. Confusion de fond : `??` lu comme « renvoie la droite quand la gauche est fausse », puis « `0` est une valeur qu'on veut garder ». Débloqué par **les deux usages de `||`** (valeur par défaut / « ou » entre deux conditions). Reformulation juste de sa part : « on compare `true` ou `false`, pas des valeurs ». Repère : comparaisons des deux côtés → `||`.
-- **Nom de classe différent entre la déclaration et le `throw`** (`ErrorOrdonnance` / `ErreurOrdonnance`) → `ReferenceError` attrapée et classée « Bug inattendu » : démonstration involontaire de l'intérêt de l'exercice.
-- **Questions de fond** : pourquoi trois textes ? → `this.name` est l'étiquette de l'erreur (affichée par le terminal quand personne ne l'attrape), les deux `console.log` sont les réactions du `catch` · que contient `Error` ? → MDN (préféré par lui), `Ctrl+clic` vers le fichier de types (« illisible »), inspection d'une instance.
-- **Test hors `try`** 🟢 : `name` affiché en tête, lecture de la pile (`stack`) jusqu'à la ligne d'origine, script arrêté (les `tester()` jamais exécutés).
-- `this.name` avec espace (`"Erreur Ordonnance"`) : convention du nom exact de la classe rappelée, non appliquée.
-
----
-
-**Niveaux** : tri des dépendances 🔴 (rechute : props exclues) · `Set` 🟢 (après relecture) · `class` / `constructor` / méthodes 🟢 · `this` perdu + flèche 🟢 · `bind` 🔴 (oublié) · fonction rangée dans un objet 🟡 · `extends` / `super` 🟢 (juste du premier coup) · pourquoi `super` avant `this` 🟡 · `extends Error` + `name` 🟢 · `instanceof` pour trier les erreurs 🟢 · **`??` vs `||` entre deux conditions 🔴** · lecture d'une pile d'erreur 🟢.
-
-**🆕 Notions ouvertes ce jour** : `extends` · `super` · erreur personnalisée (`extends Error`, `this.name`).
-
-**⚠️ Mes erreurs** : consigne « `articles` qui démarre en tableau vide » sans préciser que ce n'était pas un paramètre → question nécessaire.
-
-**🔄 Cycle de reprise** : `class` / `this` / `extends` → **N+2 ≈ S143**, puis la Library · propagation + ErrorBoundary → N+5 ≈ S144.
-
-**🔄 Rotation** : **entrent** — `bind` (cours en ouverture, priorité) · `??` vs `||` : valeur par défaut / « ou » entre deux conditions (priorité) · fonction rangée dans un objet · `this.name` / `stack` d'une erreur. **Restent** — tri des dépendances (priorité haute, rechute) · `Map` / `Set` (à froid) · le reste de la liste consolidée post-S140.
-
----
-
-### 🗺️ Avant Next.js — état
-1. Calculatrice `useReducer` + mémoïsation ✅
-2. Dark mode Shopping Cart + audit accessibilité ✅
-3. `@keyframes` sur Memory Card ✅
-4. Portails ✅ · `<dialog>` ✅ · propagation ✅ · ErrorBoundary ✅
-5. **Todo List (Odin)** 🔄 (cadrée, mise en page conçue) (+ `reduce` accumulateur objet, dates, erreur personnalisée)
-6. **`class` / `this`** 🔄 (étapes 1-5 ✅ + erreur personnalisée ✅ · `bind` à reprendre)
-7. **Library (Odin), JS pur** ⏳ — avant Next.js
-8. Traduction composant classe → hooks ⏳
-9. Créneaux courts : event loop · récursion ⏳
-10. **Next.js**
-
-**⏭️ Prochaine étape**
-1. **Petit cours `bind`** en ouverture, avec un exercice court.
-2. **Todo List** : glissement des panneaux (mobile ~375 px puis `md`) + `types.ts`.
+**⏭️ Prochaine étape** : **Next.js**, nouvelle conversation.
 
 <!-- Les nouvelles entrées de session commencent ici -->
